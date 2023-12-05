@@ -1,1 +1,1 @@
-Welcome to the DrugsLeaflets wiki!
+Information Extraction in Brazilian Medication Leaflets
